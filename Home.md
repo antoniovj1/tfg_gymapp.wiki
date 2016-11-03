@@ -2,4 +2,4 @@ El proyecto consiste en realizar una aplicación web para gestionar los entrenam
 
 Los usuarios tienen la posibilidad de consultar antiguas sesiones de entrenamiento para poder ver la evolución que han tenido.
 
-Para la realización de este proyecto se usará la pila MEAN.
+Para la realización de este proyecto se usará la pila MERN (MongoDB + Express + NodeJS + React + Redux).
