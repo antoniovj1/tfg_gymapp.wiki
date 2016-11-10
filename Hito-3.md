@@ -23,4 +23,4 @@
 heroku config:set MONGODB_URI=uri
 ```
 
-7. Con estos pasos realizados, podemos comprobar que el despliegue funciona correctamente en el siguiente enlace. (https://infraestructuravirtual.herokuapp.com/)[https://infraestructuravirtual.herokuapp.com/]
+7. Con estos pasos realizados, podemos comprobar que el despliegue funciona correctamente en el siguiente enlace. https://infraestructuravirtual.herokuapp.com/
