@@ -1,5 +1,21 @@
 # Despliegue proyecto
 
+
+## Despliegue CLI
+Para realizar el despliegue ejecutamos las siguientes ordenes:
+
+```
+heroku create infraestructuravirtual1
+git clone https://github.com/antoniovj1/infraestructura_virtual_ugr.git 
+cd infraestructura_virtual_ugr
+git push heroku master
+heroku addons:create mongolab --app infraestructuravirtual
+
+``` 
+
+
+## Despliegue manual y uso de CI
+
  En este hito he realizado un despliegue de el proyecto sobre el Paas Heroku, para ello he seguido los siguientes pasos.
 
 1. Darse de alta en Heroku, para ello simplemente se completa el formulario de alta y se espera a que se active la cuenta.
