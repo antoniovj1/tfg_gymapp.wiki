@@ -5,9 +5,9 @@
 Para realizar el despliegue ejecutamos las siguientes ordenes:
 
 ```
-heroku create infraestructuravirtual1
 git clone https://github.com/antoniovj1/infraestructura_virtual_ugr.git 
 cd infraestructura_virtual_ugr
+heroku create infraestructuravirtual
 git push heroku master
 heroku addons:create mongolab --app infraestructuravirtual
 
