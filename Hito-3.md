@@ -17,10 +17,10 @@
  heroku config --app infraestructuravirtual | grep MONGODB_URI
 ```
 
-6. (OPCIONAL) Finalmente en caso de que no hayamos realizado la creación de la base de datos mediante la extensión y lo hayamos hecho directamente des de la web de mLab debemos añadir una variable de entorno con clave MONGODB_URI y y valor la URI de la base de datos creada.
+>> (OPCIONAL) Finalmente en caso de que no hayamos realizado la creación de la base de datos mediante la extensión y lo hayamos hecho directamente des de la web de mLab debemos añadir una variable de entorno con clave MONGODB_URI y y valor la URI de la base de datos creada.
 
 ```
 heroku config:set MONGODB_URI=uri
 ```
 
-7. Con estos pasos realizados, podemos comprobar que el despliegue funciona correctamente en el siguiente enlace. https://infraestructuravirtual.herokuapp.com/
+### Con estos pasos realizados, podemos comprobar que el despliegue funciona correctamente en el siguiente enlace. https://infraestructuravirtual.herokuapp.com/
