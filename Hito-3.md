@@ -10,7 +10,8 @@ cd infraestructura_virtual_ugr
 heroku create infraestructuravirtual
 git push heroku master
 heroku addons:create mongolab --app infraestructuravirtual
-
+heroku config --app infraestructuravirtual | grep MONGODB_URI
+heroku config:set MONGODB_URI=mongodb://URI.....
 ``` 
 
 
