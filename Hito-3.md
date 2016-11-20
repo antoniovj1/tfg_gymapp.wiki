@@ -7,11 +7,16 @@ Para realizar el despliegue ejecutamos las siguientes ordenes:
 ```
 git clone https://github.com/antoniovj1/infraestructura_virtual_ugr.git 
 cd infraestructura_virtual_ugr
-heroku create infraestructuravirtual
+
+heroku create 
+
+heroku addons:add mongolab 
+
+heroku config:set NODE_ENV=production
+
 git push heroku master
-heroku addons:create mongolab --app infraestructuravirtual
-heroku config --app infraestructuravirtual | grep MONGODB_URI
-heroku config:set MONGODB_URI=mongodb://URI.....
+heroku open
+
 ``` 
 
 
