@@ -1,6 +1,8 @@
 # API
 Se dispone de una API RESTful para almacenar y extraer información de los entrenamientos.
 
+> Para comprobar si la API está funcionando puede hacerse uso de la url /api/test
+
 ## API Auth
 ### POST /api/authentication
 Post con los parametros **`username`y `password`**
