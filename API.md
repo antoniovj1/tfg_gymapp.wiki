@@ -9,7 +9,7 @@ Post con los parametros **`username`y `password`**
 En caso de que sean correctos se devuelve un **token JWT** en caso contrario un mensaje que indica que ha fallado
 **`message: 'fail'`**
 
-># Para el uso de las siguientes rutas es obligatorio estar autenticado
+># Para el uso de las siguientes rutas es obligatorio estar autenticado, es decir, en todas las peticiones se debe añadir el token obtenido -> ` req.body.token || req.query.token || req.headers['x-access-token']`
 
 ## API User
 ### POST /api/users
