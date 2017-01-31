@@ -12,7 +12,8 @@
 3. Ejecutar webpack
 4. Iniciar MongoDB
 3. Iniciar el servidor: `node server.js`
-   - Para desarrollo usar: `nodemon server.js` y `webpack  --progress --colors --watch`
+   - Para desarrollo usar: `nodemon server.js` y `webpack --config ./webpack.config.dev.js --display-error-details --progress --colors --watch
+`
 
 ## Ejecución de los test
 Para ejecutar los test usar la orden `npm test`
